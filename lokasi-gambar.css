@@ -1,0 +1,9 @@
+/* Gambar lokasi */
+.lokgrid{grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px}
+.lok{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden;border-radius:16px;transition:transform .3s,box-shadow .3s}
+.lok:hover{transform:translateY(-5px);box-shadow:0 22px 36px -24px rgba(58,26,8,.55)}
+.lok-img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform .6s}.lok:hover .lok-img{transform:scale(1.06)}
+.lok .lt{display:flex;gap:10px;align-items:center;padding:12px 14px;background:#fff;position:relative}
+.info-img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:12px;margin-bottom:14px}
+.foto-note{display:block;font-size:.78rem;color:var(--muted);margin:-6px 0 12px}
+.thumb-lok{width:96px;aspect-ratio:8/5;object-fit:cover;border-radius:8px;display:block;margin-bottom:6px;border:1px solid var(--line)}

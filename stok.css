@@ -1,0 +1,6 @@
+/* Stok: tampilan pelanggan dan admin */
+.card.habis .art{filter:grayscale(.85);opacity:.7}.card.habis h3 a{color:var(--muted)}.ribbon.out{background:var(--chili)}
+.stk{display:flex;align-items:center;gap:14px}.stk b{font-family:'Cinzel',Georgia,serif;font-size:1.8rem;color:var(--ink);min-width:48px}
+.bar{width:110px;height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--pandan)}.bar.low i{background:var(--oker)}.bar.out i{background:var(--chili)}
+.sf{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sf input[type=number]{width:84px}.sf input[name=catatan]{min-width:170px}
+.hist td.plus{color:var(--pandan);font-weight:700}.hist td.min{color:var(--chili);font-weight:700}

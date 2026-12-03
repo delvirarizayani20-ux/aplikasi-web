@@ -1,0 +1,8 @@
+/* Pengiriman otomatis dari kota terdekat */
+.kirim-box{border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px 16px;margin-bottom:14px}.kirim-box.flash{background:#fbdcd6;color:#85200f}
+.kirim-box h4{font-size:.98rem;color:var(--ink);margin-bottom:6px}
+.ship{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}.ship:last-of-type{border-bottom:0}
+.ship .pin{font-size:1.3rem}.ship b{display:block;color:var(--ink)}.ship small{color:var(--muted)}
+.tag{display:inline-block;margin-top:4px;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 10px;background:#d6ecde;color:#175235}.tag.pusat{background:#fde8c8;color:#7a4a00}
+.geo{margin-top:10px}.opt.off{opacity:.55;cursor:not-allowed}
+#tujuan{width:100%;max-width:460px}

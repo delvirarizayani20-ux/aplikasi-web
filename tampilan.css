@@ -1,0 +1,67 @@
+/* ===== Lapisan tampilan v3: lebih hidup dan premium (dimuat setelah style.css) ===== */
+body{background:radial-gradient(1100px 480px at 92% -8%,rgba(177,122,38,.09),transparent 62%),radial-gradient(900px 520px at -8% 34%,rgba(68,74,16,.06),transparent 62%),var(--kertas)}
+::selection{background:var(--goni);color:#fff}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--goni),var(--chili));z-index:60}
+/* navbar kaca */
+.nav{background:rgba(255,255,255,.84);-webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid rgba(177,122,38,.25)}
+.nav nav a{position:relative;box-shadow:none!important}.nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--goni);transition:right .3s}
+.nav nav a:hover::after,.nav nav a.on::after{right:0}
+.cart-btn{background:linear-gradient(135deg,#d9a24a,var(--goni));box-shadow:0 8px 18px -8px rgba(177,122,38,.8);transition:transform .2s}.cart-btn:hover{transform:translateY(-2px)}
+/* tombol */
+.btn{background:linear-gradient(135deg,#5a2c0d,var(--ink));border-color:transparent;box-shadow:0 10px 22px -12px rgba(55,24,1,.85);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 28px -12px rgba(128,60,36,.8);background:linear-gradient(135deg,#a24a2b,var(--chili));border-color:transparent}
+.btn.ghost{background:transparent;box-shadow:none;border:1.5px solid var(--ink);color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff}
+.nav .btn{background:linear-gradient(135deg,#5a2c0d,var(--ink));color:#fff}
+/* hero bergambar */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;min-height:90vh;background:linear-gradient(100deg,rgba(33,14,0,.93) 0%,rgba(33,14,0,.72) 46%,rgba(33,14,0,.28) 100%),url(kafe.jpg) center/cover #2a1204}
+.hero>*{position:relative;z-index:2}.hero>.beans{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.hero h1{color:#fff;font-size:clamp(2.8rem,6.6vw,5.6rem);line-height:1.02;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.hero p{color:#f3e6d4;font-size:1.15rem}
+.hero .btn{background:linear-gradient(135deg,#d9a24a,var(--goni));color:var(--ink)}.hero .btn:hover{background:#fff;color:var(--ink)}
+.hero .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75);margin-left:10px}.hero .btn.ghost:hover{background:#fff;color:var(--ink)}
+.herologo{transition:transform .25s ease-out;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55));animation:melayang 6s ease-in-out infinite}
+@keyframes melayang{50%{margin-top:-14px}}
+.beans span{position:absolute;bottom:-50px;opacity:.16;animation:naik linear infinite}
+@keyframes naik{to{transform:translateY(-110vh) rotate(260deg)}}
+.marq{background:linear-gradient(90deg,var(--ink),#5a2c0d,var(--ink));color:#e6b866;letter-spacing:.06em}
+.trust{background:linear-gradient(180deg,#fff,var(--krem))}.trust b::before{content:"✦ ";color:var(--goni)}
+/* judul bagian */
+.wrap>h2::after{content:"";display:block;width:68px;height:3px;margin-top:12px;border-radius:3px;background:linear-gradient(90deg,var(--goni),rgba(177,122,38,0))}
+.wrap>h2{font-size:clamp(2rem,4.2vw,3rem)}
+/* kartu produk */
+.card{border-radius:20px;border:1px solid #ecdcc4;overflow:hidden;box-shadow:0 1px 2px rgba(58,26,8,.06),0 20px 40px -24px rgba(58,26,8,.5)}
+.card:hover{transform:translateY(-8px);box-shadow:0 2px 4px rgba(58,26,8,.06),0 30px 50px -22px rgba(58,26,8,.55)}
+.card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.art{overflow:hidden}.pimg{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.card:hover .pimg{transform:scale(1.08)}
+.cbody h3{font-size:1.22rem}.row strong{font-size:1.28rem;color:var(--ink)}
+.card .add{border-radius:999px}
+.fav{box-shadow:0 6px 14px -6px rgba(0,0,0,.4)}
+/* toolbar produk menempel */
+.toolbar{position:sticky;top:72px;z-index:8;background:rgba(255,253,250,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:10px 4px;margin-left:-4px;margin-right:-4px;border-radius:14px}
+.chip:hover{transform:translateY(-1px)}.chip{transition:all .2s}
+/* kisah dan tile */
+.foto{position:relative}.foto::before{content:"";position:absolute;inset:18px -16px -16px 18px;border:2px solid var(--goni);border-radius:34px 130px 34px 34px;z-index:-1;opacity:.7}
+.foto img{border-radius:30px 130px 30px 30px}
+.quote{font-size:1.6rem}
+.tile{border-radius:22px;transition:transform .35s,box-shadow .35s;box-shadow:0 20px 40px -26px rgba(58,26,8,.5)}.tile:hover{transform:translateY(-6px)}
+.steps li{background:#fff;border:1px solid var(--line);border-top:4px solid var(--goni);border-radius:16px;padding:20px;box-shadow:0 16px 30px -24px rgba(58,26,8,.5)}
+.points>div{background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 14px 26px -22px rgba(58,26,8,.5)}
+/* halaman dalam: banner foto */
+.pagehead{position:relative;color:#fff;padding:72px 6vw;border-bottom:0;background:linear-gradient(100deg,rgba(33,14,0,.9),rgba(33,14,0,.5)),url(kafe-lebar.jpg) center/cover #2a1204}
+.pagehead h1{color:#fff;font-size:clamp(2.4rem,5.4vw,4rem);text-shadow:0 4px 24px rgba(0,0,0,.4)}.pagehead p{color:#f3e6d4;font-size:1.1rem}
+/* form, keranjang, toast */
+input:focus,select:focus,textarea:focus{border-color:var(--goni)!important;box-shadow:0 0 0 4px rgba(177,122,38,.22)}
+.form{border-radius:20px;box-shadow:0 24px 44px -30px rgba(58,26,8,.55)}
+.drawer{border-radius:24px 0 0 24px;box-shadow:-30px 0 70px -24px rgba(0,0,0,.55)}
+.toast{border-radius:999px;background:linear-gradient(135deg,#5a2c0d,var(--ink));box-shadow:0 18px 34px -14px rgba(0,0,0,.6)}
+.fab{transition:transform .2s}.fab:hover{transform:translateY(-3px) scale(1.06)}
+/* footer */
+.foot{background:linear-gradient(180deg,#2a1204,var(--ink));border-top:4px solid var(--goni)}
+/* animasi muncul */
+@keyframes rvIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.js .rv{opacity:0}.js .rv.in{opacity:1;animation:rvIn .75s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--d,0)*70ms)}
+@media(max-width:820px){
+  .hero{min-height:82vh;text-align:center;background:linear-gradient(rgba(33,14,0,.82),rgba(33,14,0,.72)),url(kafe.jpg) center/cover #2a1204}
+  .hero .btn.ghost{margin:10px 0 0}.toolbar{top:66px}.foto::before{display:none}
+}
+@media(prefers-reduced-motion:reduce){.herologo,.beans span{animation:none!important}.js .rv{opacity:1}}

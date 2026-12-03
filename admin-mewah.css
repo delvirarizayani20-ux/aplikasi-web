@@ -1,0 +1,65 @@
+/* ===== Admin mewah: tombol pilihan jelas + sentuhan emas (dimuat setelah admin.css) ===== */
+:root{--emas1:#f3d58a;--emas2:#c99434;--emas3:#8a5a12}
+.adm{background:radial-gradient(900px 420px at 100% -5%,rgba(217,162,74,.17),transparent 62%),radial-gradient(700px 520px at 15% 105%,rgba(63,106,102,.08),transparent 62%),#f4eee3}
+/* sidebar */
+.adm header.nav{background:linear-gradient(180deg,#2a1204,#371801 62%,#210e03);border-right:1px solid rgba(217,162,74,.4);box-shadow:10px 0 44px -22px rgba(0,0,0,.7)}
+.adm header.nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:280px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><g fill='none' stroke='%23d9a24a' stroke-width='1.4'><ellipse cx='15' cy='30' rx='15' ry='9'/><ellipse cx='45' cy='30' rx='15' ry='9'/><ellipse cx='30' cy='15' rx='9' ry='15'/><ellipse cx='30' cy='45' rx='9' ry='15'/></g></svg>");opacity:.14;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+.adm .adm-menu,.adm .nav .brand{position:relative;z-index:1}
+.adm .nav .brand img{background:#fff;box-shadow:0 0 0 2px #d9a24a,0 0 24px rgba(217,162,74,.5)}
+.adm-menu a.on{background:linear-gradient(90deg,rgba(243,213,138,.3),rgba(201,148,52,.06));box-shadow:inset 3px 0 0 var(--emas2),0 0 26px -10px rgba(243,213,138,.7)}
+/* judul */
+.adm .admin>h2:first-child{padding-left:16px;border-left:5px solid;border-image:linear-gradient(180deg,var(--emas1),var(--emas3)) 1}
+.adm .admin h2:not(:first-child)::before{content:"✦";display:inline;color:var(--emas2);font-size:.62em;margin-right:12px;vertical-align:.25em}
+/* tombol pilihan (filter) */
+.adm .admin .chips{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:16px;background:linear-gradient(180deg,#fff,#faf3e6);border:1px solid #e1c98f;box-shadow:inset 0 1px 0 #fff,0 14px 26px -18px rgba(58,26,8,.55)}
+.adm .admin .chip{display:inline-block;padding:9px 18px;border-radius:11px;font-weight:600;font-size:.9rem;color:#5a3a1e;background:#fff;border:1px solid #e6d3ae;text-decoration:none;cursor:pointer;transition:all .2s}
+.adm .admin .chip:hover{background:#fff4d9;border-color:var(--emas2);color:#371801;transform:translateY(-1px)}
+.adm .admin .chip.on{color:#2a1204;background:linear-gradient(135deg,var(--emas1),var(--emas2) 58%,#a8741f);border-color:var(--emas3);box-shadow:0 0 0 2px rgba(201,148,52,.3),0 10px 18px -10px rgba(138,90,18,.9);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+/* kolom isian, daftar pilihan, sakelar */
+.adm input,.adm select,.adm textarea{border:1.5px solid #d9c49a;background:#fff;color:var(--ink)}
+.adm select{-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23803c24' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>") no-repeat right 12px center/14px;padding:10px 38px 10px 14px;border-radius:12px;font-weight:600;cursor:pointer;box-shadow:inset 0 1px 0 #fff,0 6px 12px -10px rgba(58,26,8,.7)}
+.adm select:hover{border-color:var(--emas2)}
+.adm input:focus,.adm select:focus,.adm textarea:focus{border-color:var(--emas2)!important;box-shadow:0 0 0 4px rgba(201,148,52,.24)!important;outline:0}
+.adm input[type=checkbox]{-webkit-appearance:none;appearance:none;width:48px;height:28px;padding:0;margin:0;border:1.5px solid #cdb68a;border-radius:99px;background:#e9dfca;position:relative;cursor:pointer;flex:none;vertical-align:middle;transition:background .25s,border-color .25s}
+.adm input[type=checkbox]::after{content:"";position:absolute;top:2px;left:2px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.35);transition:left .25s}
+.adm input[type=checkbox]:checked{background:linear-gradient(135deg,var(--emas1),var(--emas2));border-color:var(--emas3)}.adm input[type=checkbox]:checked::after{left:23px}
+.adm .form input[type=checkbox]{width:48px}
+.adm input[type=file]::file-selector-button{margin-right:10px;padding:7px 14px;border:0;border-radius:99px;background:linear-gradient(135deg,var(--emas1),var(--emas2));color:#2a1204;font-weight:700;cursor:pointer}
+/* tombol aksi */
+.adm .btn{letter-spacing:.02em}
+.adm .btn.ghost{background:#fff;color:#5a3a1e;border:1.5px solid var(--emas2);box-shadow:0 8px 16px -12px rgba(58,26,8,.6)}.adm .btn.ghost:hover{background:#fff4d9;color:#371801;border-color:var(--emas3)}
+.adm .btn.danger{background:linear-gradient(135deg,#b3382a,#8a2316);color:#fff}
+.adm .btn[value=tambah]{background:linear-gradient(135deg,#5f8a3a,#3d5a1f);color:#fff;border-color:transparent}
+.adm .btn[value=kurangi]{background:#fff;color:#803c24;border:1.5px solid #803c24}.adm .btn[value=kurangi]:hover{background:#803c24;color:#fff}
+.adm .btn[value=atur]{background:#fff4d9;color:#6b4a1c;border:1.5px solid var(--emas2)}.adm .btn[value=atur]:hover{background:var(--emas2);color:#2a1204}
+/* kartu, tabel, form */
+.adm .stat,.adm .panel{border:1px solid rgba(201,148,52,.28);background:linear-gradient(180deg,#fff,#fffaf0)}
+.adm .stat::before{background:linear-gradient(180deg,var(--emas1),var(--emas3))}
+.adm .stat{transition:transform .3s,box-shadow .3s}.adm .stat:hover{transform:translateY(-4px);box-shadow:0 26px 40px -26px rgba(58,26,8,.55)}
+.adm .stat .ic{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#f6e3b5,#e0b45c);color:#5a3a0e}.adm .stat .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.adm .admin th{background:linear-gradient(180deg,#fbf3e2,#f6ead0);color:#6b4a1c;border-bottom:2px solid #e1c98f}
+.adm .admin tr:hover td{background:#fffaf0}
+.adm .admin .form{box-shadow:inset 0 3px 0 var(--emas2),0 18px 36px -28px rgba(58,26,8,.45)}
+.adm .badge{padding:4px 12px;font-weight:700;border:1px solid rgba(0,0,0,.06)}
+.adm .flash{border-left:5px solid var(--emas2);box-shadow:0 14px 30px -22px rgba(58,26,8,.5)}.adm .flash.err{border-left-color:var(--chili)}
+/* banner sambutan */
+.adm .welcome{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:30px 34px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#2a1204,#4a2209 58%,#6b3412);box-shadow:0 34px 54px -32px rgba(55,24,1,.85)}
+.adm .welcome::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><g fill='none' stroke='%23d9a24a' stroke-width='1.4'><ellipse cx='15' cy='30' rx='15' ry='9'/><ellipse cx='45' cy='30' rx='15' ry='9'/><ellipse cx='30' cy='15' rx='9' ry='15'/><ellipse cx='30' cy='45' rx='9' ry='15'/></g></svg>");opacity:.1}
+.adm .welcome::after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(243,213,138,.5),transparent 65%)}
+.adm .welcome>*{position:relative;z-index:1}
+.adm .welcome small{color:#f0cf85;font-weight:600}.adm .welcome h2{color:#fff;font-size:2rem;margin:6px 0;padding:0;border:0}.adm .admin .welcome h2::before{display:none}.adm .welcome p{color:#f1e4d3;margin:0}
+.adm .welcome .btn{background:linear-gradient(135deg,var(--emas1),var(--emas2));color:#2a1204;border:0}.adm .welcome .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.65);box-shadow:none}.adm .welcome .btn.ghost:hover{background:#fff;color:#2a1204}
+.adm .wact{display:flex;gap:10px;flex-wrap:wrap}
+.adm ::-webkit-scrollbar{width:10px;height:10px}.adm ::-webkit-scrollbar-thumb{background:#d9c49a;border-radius:10px;border:2px solid #f4eee3}
+
+/* ===== Perbaikan: teks menu samping selalu terbaca (menimpa aturan menu situs publik) ===== */
+.adm header.nav nav.adm-menu{display:flex!important;position:static;flex-direction:column;align-items:stretch;gap:2px;background:none;padding:0;border:0}
+.adm header.nav nav.adm-menu a{color:#fff;opacity:1;font-weight:600;font-size:.95rem;padding:11px 14px;border-radius:12px;box-shadow:none!important;text-decoration:none}
+.adm header.nav nav.adm-menu a::after{display:none}
+.adm header.nav nav.adm-menu a span{color:inherit}
+.adm header.nav nav.adm-menu a:hover{background:rgba(243,213,138,.16);color:#fff;opacity:1}
+.adm header.nav nav.adm-menu a.on{background:linear-gradient(135deg,#f3d58a,#c99434);color:#2a1204;font-weight:700;box-shadow:0 10px 22px -10px rgba(243,213,138,.7)!important}
+.adm header.nav nav.adm-menu a.on svg{stroke:#2a1204}
+.adm header.nav nav.adm-menu .adm-sec{display:flex;align-items:center;gap:10px;color:#f0cf85;font-size:.78rem;font-weight:700;padding:18px 14px 8px}
+.adm .adm-sec::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(240,207,133,.55),transparent)}
+@media(max-width:900px){.adm header.nav nav.adm-menu{flex-direction:row;gap:4px}.adm header.nav nav.adm-menu a{padding:9px 14px;flex:none}.adm header.nav nav.adm-menu .adm-sec{display:none}}

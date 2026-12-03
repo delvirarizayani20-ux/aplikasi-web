@@ -1,0 +1,34 @@
+AROMA NUSA KOPI — CATATAN INTEGRASI LANJUTAN
+
+SUDAH DITAMBAHKAN DALAM PAKET INI
+1. Dropdown provinsi > kabupaten/kota > kecamatan > desa/kelurahan bertingkat pada checkout.
+   Sumber data: API wilayah.id. Membutuhkan koneksi internet dari browser pelanggan.
+2. Halaman lacak.php untuk mencari pesanan dengan kode pesanan. Halaman menampilkan status dan nomor resi yang diisi admin.
+3. Tombol "Kirim update WhatsApp" pada daftar pesanan admin. Tombol membuka WhatsApp dengan pesan siap kirim ke nomor pelanggan.
+4. Data nomor resi menggunakan kolom transaksi.resi yang sudah tersedia pada skema pembayaran.
+
+YANG MEMERLUKAN AKUN / KREDENSIAL TOKO (BELUM AKTIF OTOMATIS)
+A. Tarif kurir aktual dan pilihan Ekonomi/Reguler/Kilat
+   Tarif pada sistem saat ini masih berasal dari tabel tarif_kurir dan rumus internal (bukan quote real-time kurir).
+   Untuk tarif aktual, pilih agregator/API kurir (mis. RajaOngkir/Komerce atau penyedia resmi kurir), buat akun,
+   aktifkan layanan dan dapatkan API key. Integrasi backend harus menggunakan API key di server, bukan JavaScript.
+   Data yang harus dipastikan: alamat asal toko/gudang, kode pos asal, berat produk dalam gram, dimensi paket,
+   kode wilayah tujuan, kurir, service code, biaya asuransi/packing, dan biaya tambahan.
+   Jangan menampilkan harga estimasi sebagai harga final sebelum API mengembalikan tarif yang valid.
+B. Pelacakan otomatis
+   Halaman lacak saat ini menampilkan status internal dan nomor resi. Tracking perjalanan paket otomatis
+   memerlukan endpoint tracking dari agregator/kurir dan API key yang sesuai.
+C. WhatsApp otomatis
+   Tombol saat ini membuka WhatsApp untuk dikirim oleh admin (klik untuk mengirim). Pengiriman otomatis tanpa
+   klik membutuhkan WhatsApp Business Platform Cloud API, nomor bisnis terverifikasi, Phone Number ID,
+   access token permanen, template pesan yang disetujui bila diperlukan, dan webhook status pesan.
+   Simpan token hanya di konfigurasi server/environment; jangan masukkan token ke JavaScript atau repositori publik.
+
+SEBELUM GO-LIVE
+- Uji dropdown untuk seluruh tingkatan wilayah dan siapkan fallback input manual bila API wilayah sedang gagal.
+- Isi koordinat/alamat asal dan kode pos gudang pada konfigurasi ongkir.
+- Tetapkan berat dan dimensi setiap produk; tanpa berat, tarif aktual tidak akurat.
+- Pasang API key agregator di server, uji tarif tiap service, lalu aktifkan pilihan Ekonomi/Reguler/Kilat hanya
+  jika service tersebut tersedia untuk rute yang dipilih.
+- Uji perubahan status, nomor resi, link lacak, dan pesan WhatsApp ke nomor uji.
+- Aktifkan HTTPS, backup database, dan jangan menyimpan token API di file yang dapat diunduh publik.

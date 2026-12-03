@@ -1,0 +1,11 @@
+/* Pesan masuk dan balasan */
+.msg{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.msg .mh{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px}
+.thread{display:grid;gap:10px}.thread .q,.thread .a{padding:12px 14px;border-radius:12px;font-size:.95rem}
+.thread .q{background:var(--kertas);border:1px solid var(--line)}
+.thread .a{background:var(--krem);border-left:4px solid var(--goni);margin-left:22px}
+.thread small{display:block;color:var(--muted);margin-bottom:4px}
+.rf{display:grid;gap:8px;margin-top:14px}.rf textarea{width:100%}
+.mact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}.mact form{margin:0}
+.badge.m-baru{background:#fde8c8}.badge.m-dibaca{background:#e8def8}.badge.m-dibalas{background:#d7f0dc}
+.admin .chips a.chip{text-decoration:none}

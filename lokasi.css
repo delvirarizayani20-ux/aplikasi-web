@@ -1,0 +1,7 @@
+/* Lokasi: halaman Tentang dan Admin */
+.lead{max-width:62ch;margin-bottom:20px;color:var(--muted)}
+.lchip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 16px;border-radius:999px;cursor:pointer;font:600 .9rem 'Montserrat',sans-serif}.lchip:hover{background:var(--krem)}.lchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}.lchip i{font-style:normal;opacity:.7;margin-left:4px}
+.lokbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-bottom:16px}
+.lokgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
+.lok{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.lok .pin{font-size:1.3rem}.lok b{display:block;color:var(--ink)}.lok small{color:var(--muted)}.lok[hidden]{display:none}
+.lokstat{display:flex;gap:34px;margin:0 0 22px}.lokstat b{display:block;font-family:'Cinzel',Georgia,serif;font-size:2.4rem;color:var(--ink);line-height:1}.lokstat span{font-size:.9rem;color:var(--muted)}
